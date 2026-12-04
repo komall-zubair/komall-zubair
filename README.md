@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Komal Zubair 👋
 
-<!--
-**komall-zubair/komall-zubair** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student passionate about programming, problem-solving, and learning new technologies. I'm currently building my programming foundations and exploring the world of software development.
+
+### 👩‍💻 About Me
+
+- 🎓 Computer Science Student
+- 💻 Currently learning C++
+- 🌱 Exploring programming and software development
+- 🧠 Interested in problem-solving and learning new technologies
+- 🚀 Working towards becoming a skilled software developer
+
+### 🛠️ Languages & Tools
+
+- **Programming Languages:** C++
+- **Tools:** Git, GitHub
+- **Currently Exploring:** Programming Fundamentals
+
+### 🎯 My Goals
+
+- Strengthen my programming skills
+- Build practical projects
+- Learn new technologies
+- Contribute to open-source projects
+- Grow as a software developer
+
+### 📫 Connect With Me
+
+- GitHub: [@komall-zubair](https://github.com/komall-zubair)
+
+---
+
+⭐ *Learning, building, and improving one step at a time.*
